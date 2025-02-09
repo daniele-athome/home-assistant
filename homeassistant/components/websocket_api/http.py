@@ -47,6 +47,7 @@ if TYPE_CHECKING:
 CLOSE_MSG_TYPES = {WSMsgType.CLOSE, WSMsgType.CLOSED, WSMsgType.CLOSING}
 AUTH_MESSAGE_TIMEOUT = 10  # seconds
 CLOSE_TIMEOUT_AT_STOP = 0.25  # seconds
+AUTH_MESSAGE_TIMEOUT = 30  # seconds
 
 
 _WS_LOGGER: Final = logging.getLogger(f"{__name__}.connection")
